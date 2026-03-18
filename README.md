@@ -1,6 +1,6 @@
 # CA_GAR_Dataset Introduction
 
-This repository provides a dataset for research on **Congestion-Aware Graph Attention Routing (CA-GAR)**. 
+This repository provides the official dataset for the paper: **"Congestion-Aware Adaptive Routing Based on Graph Attention Networks and Dynamic Cost Optimization"**.
 
 The dataset is generated based on the **NS-3 network simulation platform**, covering three typical network load scenarios:
 - Light
